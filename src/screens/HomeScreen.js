@@ -5,7 +5,7 @@ import { CATEGORIES } from "../utils/helpers";
 export default function HomeScreen({ navigation }) {
   const categories = [
     { key: CATEGORIES.MOVIE, image: require("../../assets/movie.png") },
-    { key: CATEGORIES.TV_SHOW, image: require("../../assets/tv-show.png") },
+    { key: CATEGORIES.TV_SHOW, image: require("../../assets/tv_show.png") },
     { key: CATEGORIES.ANIME, image: require("../../assets/anime.jpg") },
     { key: CATEGORIES.MANGA, image: require("../../assets/manga.png") },
     { key: CATEGORIES.MANHWA, image: require("../../assets/manhwa.jpg") },

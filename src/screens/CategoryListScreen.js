@@ -225,6 +225,7 @@ const styles = StyleSheet.create({
   modalButtons: {
     flexDirection: "row",
     justifyContent: "flex-end",
+    alignItems: "center",
     marginTop: 16,
   },
   modalCancel: { marginRight: 12 },
